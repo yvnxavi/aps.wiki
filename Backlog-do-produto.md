@@ -12,6 +12,8 @@
 | US09 | como professor eu gostaria de uma forma simples de reserva dterface dinâmica e intuitiva para facilitar a visibilidade | 0
 | US10 | Como monitor, gostaria de já possuir uma conta própria para poder fazer login mais rapidamente | 0
 | US11 | Como monitor eu gostaria de visualizar a planilha onde está a mostra as últimas reservas das chaves  | 0 
+| US12 | Como usuário eu gostaria de poder solicitar autorização diretamente do sistema para um monitor | 0 
+
 
 # Diagrama
 
