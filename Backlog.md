@@ -1,5 +1,3 @@
-# Projeto cidade INFO
-
 #Equipe
 | Nome | Responsabilidade | E-mail | Github
 | ---------- | ---------- | ---------- | ----------
