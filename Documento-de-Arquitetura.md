@@ -11,3 +11,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![image](https://github.com/yvnxavi/aps/assets/144709505/2cbb1246-636b-4094-921a-c02da551def1)
 
 # 2.1 Atores dos Casos de Uso
+| Ator | Descrição |
+| ---------- | ----------
+| Aluno | O aluno irá registrar sua entrada e saída e poderá consultar seus dados|
+| Professor | O professor pode consultar dados dos alunos e gerar notificação|
+| Vigilante | O professor pode consultar dados dos alunos e gerar notificação|
+| Coordenador | O professor pode consultar dados dos alunos e gerar notificação|
+
