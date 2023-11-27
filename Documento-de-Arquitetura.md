@@ -9,3 +9,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 2. Visão dos Casos de Uso
 
 ![image](https://github.com/yvnxavi/aps/assets/144709505/2cbb1246-636b-4094-921a-c02da551def1)
+
+# 2.1 Atores dos Casos de Uso
