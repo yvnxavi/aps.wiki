@@ -18,3 +18,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Vigilante | O vigilante pode registrar a posse das chaves|
 | Coordenador | O coordenador |
 
+# 3 Diagramas
+#4 Visão lógica
