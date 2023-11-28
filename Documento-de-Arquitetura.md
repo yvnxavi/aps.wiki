@@ -24,8 +24,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC01 - Registrar notificação | Registrar notificação para aluno.|
 | UC02 - Fazer login | Acessar funcionalidades do sistema. |
 | UC03 - Visualizar autorização | Visualizar autorização do usuário. |
-| UC04 -  |  |
-| UC05 -  |  |
+| UC04 - Visualizar devolução | Visualizar devolução do usuário. |
+| UC05 - Visualizar planilha | visualizar a planilha onde está a mostra as últimas reservas das chaves. |
 
 # 3. Visão Lógica
 ## 3.1 Classe
