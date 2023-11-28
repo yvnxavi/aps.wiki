@@ -15,6 +15,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | ---------- | ----------
 | Aluno | O aluno irá registrar sua entrada e saída e poderá consultar seus dados|
 | Professor | O professor pode consultar dados dos alunos e gerar notificação|
-| Vigilante | O professor pode consultar dados dos alunos e gerar notificação|
+| Vigilante | O vigilante pode|
 | Coordenador | O professor pode consultar dados dos alunos e gerar notificação|
 
