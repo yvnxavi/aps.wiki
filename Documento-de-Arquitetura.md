@@ -16,7 +16,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Aluno | O aluno irá registrar sua entrada e saída e poderá consultar seus dados|
 | Professor | O professor pode consultar dados dos alunos e gerar notificação|
 | Vigilante | O vigilante pode registrar a posse das chaves|
-| Coordenador | O coordenador |
+| Coordenador | O coordenador cede a autorização das chaves juntamente com o cadastro de novas chaves |
 
 # 3 Diagramas
 #4 Visão lógica
