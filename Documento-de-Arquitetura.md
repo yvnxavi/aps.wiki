@@ -37,8 +37,6 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![image](https://github.com/yvnxavi/aps/assets/146754743/2c7012c8-55ef-487b-8b6f-8456c10ebc09)
 
 ## 3.2.2 Lógica das Responsabilidades
-
-***
 **Classe:** Posse
 
 **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
