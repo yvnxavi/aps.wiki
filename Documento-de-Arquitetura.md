@@ -37,8 +37,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ![image](https://github.com/yvnxavi/aps/assets/146754743/2c7012c8-55ef-487b-8b6f-8456c10ebc09)
 
 ## 3.2.2 Lógica das Responsabilidades
-### **Classe:** Posse
-### **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
+
+***
+**Classe:** Posse
+
+**Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 * Criar um objeto usuário com os dados repassados.
 * Criar um objeto chave com os dados repassados.
@@ -46,7 +49,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 * Verificar se a chave existe
 * Verificar se a chave está disponível
 * Verificar autorização do usuário para posse da chave
-### **Responsabilidade:** emAberto() - Listar as chaves não devolvidas.
+
+**Responsabilidade:** emAberto() - Listar as chaves não devolvidas.
 
 * Verificar as posses sem data de devolução
 * Criar uma lista de posses em abertos
