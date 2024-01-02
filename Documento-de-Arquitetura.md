@@ -28,6 +28,27 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC05 - Visualizar planilha | visualizar a planilha onde está a mostra as últimas reservas das chaves. |
 
 # 3. Visão Lógica
-## 3.1 Classe
+## 3.1 Classes
 ![image](https://github.com/yvnxavi/aps/assets/146754743/00afc5fb-b0fd-48d1-8bcd-19ae670eb042)
+
+# 3.2 Colaboração entre classes
+* O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+## 3.2.1 Cartão CRC
+
+
+## 3.2.2 Lógica das Responsabilidades
+### **Classe:** Posse
+### **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
+
+* Criar um objeto usuário com os dados repassados.
+* Criar um objeto chave com os dados repassados.
+* Verificar se o usuário existe
+* Verificar se a chave existe
+* Verificar se a chave está disponível
+* Verificar autorização do usuário para posse da chave
+### **Responsabilidade:** emAberto() - Listar as chaves não devolvidas.
+
+* Verificar as posses sem data de devolução
+* Criar uma lista de posses em abertos
+* Exibir os dados dos usuários e das chaves da lista de posses em abertos
 
